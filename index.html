@@ -4,7 +4,7 @@
 <meta name="theme-color" content="#121212">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-capable" content="yes">
-<link rel="manifest" href="manifest.json?v=1">
+<link rel="manifest" href="manifest.json?v=2">
 <link rel="icon" href="icon.svg">
 <link rel="apple-touch-icon" href="icon-192.png">
 <title>DigMC – Taktyka dnia</title>
@@ -57,11 +57,11 @@ h2{font-size:16px;margin:22px 0 8px;color:#ccc}
 const T=[ // 0 = niedziela (jak w JS)
  {d:'Niedziela',n:'Twój wybór',s:['Graj taktyką, która w tym tygodniu wygrała najwięcej (patrz niżej)'],t:'Szlifujesz swoją najmocniejszą taktykę.'},
  {d:'Poniedziałek',n:'Klasyk',s:['Dzwonek – rzuć, gdy jest WYSOKO','Użył lampionu? → Lodowa różdżka','Pole śmierci','Zamek z piasku, gdy pole minie'],t:'Rzucanie dzwonka wysoko w locie.'},
- {d:'Wtorek',n:'Pułapka na uciekiniera',s:['Walcz na ziemi bez eventówek','Użył lampionu? → Różdżka','Ma mało HP i odpala elytrę → Dzwonek','Ląduje → Pole śmierci','Pole minęło → Zamek z piasku'],t:'Cierpliwość – nie wydawaj eventówek za wcześnie.'},
+ {d:'Wtorek',n:'Pułapka na uciekiniera',s:['Walcz na wyspie bez eventówek','Użył lampionu? → Różdżka','Ma mało HP i odpala elytrę → Dzwonek','Ląduje → Pole śmierci','Pole minęło → Zamek z piasku'],t:'Cierpliwość – nie wydawaj eventówek za wcześnie.'},
  {d:'Środa',n:'Strącanie',s:['Dzwonek na przelatującego gracza','Stań tam, gdzie spadnie','Ląduje → Zamek z piasku','Potem Pole śmierci','Użył lampionu? → Różdżka'],t:'Przewidywanie, gdzie wyląduje.'},
  {d:'Czwartek',n:'Łowca lampionów',s:['Bij mocno od początku – zmuś go do lampionu','„PRZECIWNIK UŻYŁ LAMPIONU” → od razu Różdżka','Pełny atak','Ucieka → Dzwonek → Pole'],t:'Szybka reakcja na lampion.'},
  {d:'Piątek',n:'Bez eventówek',s:['Czyste PvP – tylko miecz','Bij przy pełnym wskaźniku ataku','Unikaj ciosów, krąż wokół przeciwnika'],t:'Podstawy – celność i timing.'},
- {d:'Sobota',n:'Długa blokada',s:['Pole śmierci','Gdy minie → Zamek z piasku','Gdy minie → znowu Pole (jeśli gotowe)','Lampion → Różdżka','Ucieka w powietrzu → Dzwonek'],t:'Łańcuch blokad bez przerwy.'}
+ {d:'Sobota',n:'Długa blokada',s:['Pole śmierci (masz je raz na walkę – długi cooldown)','Gdy pole minie → od razu Zamek z piasku','Użył lampionu → Różdżka','Ucieka w powietrzu → Dzwonek'],t:'Pole i zamek jedno po drugim – bez przerwy w blokadzie.'}
 ];
 const ORDER=[1,2,3,4,5,6,0];
 let st={};try{st=JSON.parse(localStorage.getItem('digmc-wyniki')||'{}')}catch(e){}
